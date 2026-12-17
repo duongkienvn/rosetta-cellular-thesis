@@ -1,0 +1,15 @@
+# THESIS_TASK_03 — Split implementation decisions
+
+User xác nhận Task2 APPROVED; Task3 authorized, develop baseline f31521fa2a955e436ed1899ac0196c390bed1813. Protocol v0.1.0 unchanged. Các implementation decisions dưới đây được ghi trước actual split materialization, không dùng outcome values hoặc scores để chọn namespace/ordering.
+
+Namespace encoding: canonical UTF8 JSON `{namespace:{generator,seed,dataset,level,stage,outer_fold},identity:exact_ID}`, sorted keys/compact separators qua Task1 canonical_bytes. Generator `rosetta-thesis-split-v1`, seed20261218. Stage outer/inner/source; inner có outer_fold integer, các stage khác null. SHA256 sorting ties bằng exact lexical ID. Namespace không dùng file path, timestamp, outcome hoặc Python hash. Encoding này concretizes namespace chưa có byte encoding trong method specification, không đổi thuật toán hoặc seed.
+
+L1 treatment IDs unique, SHA order rồi round-robin5 outer/3 inner. L2 whole perturbation groups descending treatment count, SHA/lexical size ties; assign fold theo (current row count, group count, index). L3 cùng group rule,3 source-only tuning folds; full-source fitting và separately qualified destination IDs. Related biological groups crossing L1 là hợp lệ và được count, không reject. All row indices refer to frozen Task2 ordered rows; identities copied explicitly. Không outcome stratification, target variance audit hoặc fallback tự động.
+
+Trusted loading dùng explicit Task03 dataset/completion hashes và SHA256 của verification receipts từ approved Task2 ZIP. Candidate complete.json không tự cấp trust. Loader xác minh toàn bộ20 required payloads, full experiment/run/job/science identity, successful original + subsequent scientific receipt, float64 shapes/orders/content hashes và unchanged panels. Không recompute/overwrite Task2 matrices. Public config có trust anchors/relative receipt locators; raw data/identity lists remain private.
+
+New modules: trusted_data.py, splits.py, materialize_splits.py; preprocessing.py và evaluation.py độc lập. No runtime imports from private inherited/source code; existing97 tests unchanged. Actual generation receipt/audit và final test results bổ sung tại reports/task03/VERIFICATION.md và standalone handoff. Source/data byte preservation audit độc lập trước/sau. Dừng Task3 cho review; không Task4.
+
+## Bounded numerical review revision
+
+Task3 architecture/split/preprocessing/method accepted within review scope; current numerical corrections pending ChatGPT review. Only evaluation.py runtime changed. Pearson covariance, SSE ratios, error/SD norms and aggregate interpolation use stable equivalent arithmetic; thresholds/units/weights/coverage/bootstrap policy unchanged. No actual data scores/fits. Original job-c/six split payloads preserved, new metrics-v2 registry copies exact bytes with revised code provenance. See REVIEW_CORRECTIONS.md and current VERIFICATION.md for actual182 local PASS and176 clean PASS/6 optional SKIP plus old/new identities. Original v1 ZIP is immutable evidence; no Task4 authorization.
