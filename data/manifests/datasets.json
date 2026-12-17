@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LUAD-upstream",
+    "relative_path": "data/raw/rosetta_upstream/LUAD-BBBC041-Caicedo",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "LUAD-frozen",
+    "relative_path": "data/processed/role-b/luad-v1",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "LINCS-Pilot1",
+    "relative_path": "work/role-b/results/task9-1-luad-lincs-transfer-2026-12-11/downloads",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "replicate-QC",
+    "relative_path": "data/raw/rosetta_reference/RepCorrDF-f232059.xlsx",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "LUAD-metadata",
+    "relative_path": "data/processed/role-b/luad-v1/samples.csv",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "LINCS-metadata",
+    "relative_path": "work/role-b/results/task9-1-luad-lincs-transfer-2026-12-11/lincs_treatment_mapping.csv",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "CDRP-bio",
+    "relative_path": "data/raw/rosetta_upstream/CDRP-bio",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  },
+  {
+    "id": "TA-ORF",
+    "relative_path": "data/raw/rosetta_upstream/TA-ORF",
+    "ownership": "external-read-only",
+    "download_status": "NO_DOWNLOAD_TASK_0A",
+    "publication_status": "DATA_USAGE_TERMS_NOT_VERIFIED"
+  }
+]

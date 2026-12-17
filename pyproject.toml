@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rosetta-cellular-thesis"
+version = "0.0.1"
+description = "Independent thesis foundation for generalization and robust CP to GE prediction"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "numpy==2.5.4", "pandas==3.1.0", "scipy==1.18.1",
+  "scikit-learn==1.9.1", "pyarrow==26.0.0", "threadpoolctl==3.7.0",
+  "psutil==7.2.2", "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+rosetta-thesis = "rosetta_thesis.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["rosetta_thesis._inherited*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=.local/pytest"

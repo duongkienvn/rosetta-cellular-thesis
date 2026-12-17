@@ -1,0 +1,4 @@
+# Copy to ignored configs/local.toml; fill absolute paths on your own machine.
+[paths]
+nckh_root = ""
+data_root = ""

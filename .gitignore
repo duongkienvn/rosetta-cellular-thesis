@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Thesis local state and publication quarantine
+.idea/
+.vscode/
+.local/
+.env.*
+!.env.example
+configs/local.toml
+references/private/
+src/rosetta_thesis/_inherited/
+data/raw/
+data/processed/
+results/**/checkpoints/
+results/**/predictions/
+results/**/runtime/
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.csv.gz
+*.tmp
+*.lock
+*.jsonl
