@@ -1,0 +1,16 @@
+schema = 1
+
+[protocol]
+id = "THESIS-0C-v0.1.0"
+status = "ACCEPTED_METHOD_CONTRACT"
+
+[authorization]
+status = "INFRASTRUCTURE_ONLY"
+approval_reference = "THESIS_TASK_01 explicit user implementation request; no fitting"
+
+[resources]
+max_fits = 0
+max_seconds = 3600
+max_bytes = 104857600
+workers = 1
+threads = 1

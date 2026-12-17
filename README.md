@@ -51,6 +51,19 @@ A public clone can use the infrastructure independently; private legacy tests sk
 
 ## Workflow and current status
 
+Task01 infrastructure implemented for review: typed contracts, destination guards, versioned fingerprints, exclusive artifact manifests, owner-safe locks/resume and structured events. No model training or dataset/panel/fold materialization. See [Task01 handoff](planning/THESIS_TASK_01_HANDOFF.md) and [contract/threat-model documentation](reports/task01/DATA_AND_ARTIFACT_CONTRACTS.md).
+
+Review corrections: job artifacts now require a complete `RunIdentity` and artifact manifest schema2; schema1 manifests are rejected without migration. Portable artifact names reject slash/case aliases and reserved completion names. Model contracts accept only canonical `Lasso`, `Ridge`, `ElasticNet` identifiers. See [correction evidence](reports/task01/REVIEW_CORRECTIONS.md).
+
+```powershell
+.venv/Scripts/python -m rosetta_thesis --validate-config configs/experiments/task01.toml
+.venv/Scripts/python -m pytest -q
+```
+
+Fresh public checkout: after installing pytest, run `python -m pytest -q tests/test_infrastructure.py tests/test_review_corrections.py` for the independent standard-library runtime checks. No private directories or manual `.local` creation are needed. Test setup creates a unique destination-owned `.local/pytest-*` directory; it does not clean unrelated directories. Full foundation verification also needs the project's scientific dependencies. `python -m pytest -q -m legacy_reference` explicitly selects optional historical checks; they skip when private references are absent. Full public suite reports those skips separately.
+
+Independent runtime uses the Python standard library; the scientific dependencies remain pinned for later tasks and historical foundation tests. Protocol approval and execution authorization are separate. Output guards are application-level checks, not an OS sandbox. No ambiguous lock is automatically stolen or deleted.
+
 Task 0A initializes the foundation and verifies non-training utilities. No new scientific results or approved thesis evaluation protocol. Later work follows reviewed protocol → smoke → pilot → approved full scale, with provenance/configuration/folds/seeds/environment and preserved negative results. Saved-output verification differs from refitting.
 
 Start with [Task 0A handoff](planning/THESIS_TASK_0A_HANDOFF.md), [migration report](docs/migration/MIGRATION_REPORT.md), [verification](docs/migration/TASK_0A_VERIFICATION.md) and [trained-model inventory](docs/migration/TRAINED_MODEL_INVENTORY.md). Source attribution and artifact locators: [reference manifest](references/nckh/REFERENCE_MANIFEST.json).

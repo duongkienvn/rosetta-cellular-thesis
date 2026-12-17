@@ -1,10 +1,8 @@
 """Small file-level provenance and atomic destination checkpoint envelopes."""
 import hashlib
 import json
-import os
-import tempfile
 from pathlib import Path
-from .paths import output_path, repository_root
+from .paths import output_path, PathGuard, protected_roots
 
 
 def sha256_file(path):
@@ -23,18 +21,8 @@ def save_checkpoint(relative, payload):
     path = output_path(relative)
     envelope = {"schema": 1, "payload": payload, "sha256": canonical_hash(payload)}
     encoded = json.dumps(envelope, indent=2, allow_nan=False).encode()
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, temporary = tempfile.mkstemp(prefix=path.name, suffix=".tmp", dir=path.parent)
-    try:
-        with os.fdopen(fd, "wb") as stream:
-            stream.write(encoded)
-            stream.flush()
-            os.fsync(stream.fileno())
-        # Exclusive publication prevents overwriting canonical outputs.
-        os.link(temporary, path)
-    finally:
-        Path(temporary).unlink(missing_ok=True)
-    return path
+    from .artifacts import publish_bytes
+    return publish_bytes(PathGuard((path.parent,), protected_roots()), path, encoded)
 
 
 def load_checkpoint(path):

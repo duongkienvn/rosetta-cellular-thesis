@@ -25,4 +25,5 @@ exclude = ["rosetta_thesis._inherited*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "--basetemp=.local/pytest"
+pythonpath = ["src"]
+markers = ["legacy_reference: optional private historical reference verification (no fitting)"]
