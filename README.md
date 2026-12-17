@@ -44,12 +44,18 @@ Fill ignored TOML with machine-local paths, or set `ROSETTA_NCKH_ROOT` to the ex
 ```powershell
 .venv/Scripts/python -m rosetta_thesis --help
 .venv/Scripts/python -m rosetta_thesis --inventory
-.venv/Scripts/python -m pytest -q
+.venv/Scripts/python -m pytest -q tests/test_infrastructure.py tests/test_review_corrections.py tests/test_task04_authorization_corrections.py
 ```
 
 A public clone can use the infrastructure independently; private legacy tests skip when unpublished modules are absent. Authorized local users can import `rosetta_thesis._inherited.cp_to_ge_lasso` from the editable checkout with explicit input paths. Do not run legacy training entry points in Task 0A.
 
 ## Workflow and current status
+
+**Phase1 research infrastructure APPROVED (2026-12-17).** User confirmed independent ChatGPT approval of Task4 and bounded corrections v2. Task1–4 engineering is complete: independent contracts, validated dataset/target manifests, deterministic evaluation/preprocessing and guarded scalar model/persistence engine. See [approval and milestone record](reports/task04/APPROVAL_AND_PHASE1_MILESTONE.md) and [Task4 handoff](planning/THESIS_TASK_04_HANDOFF.md).
+
+No actual research execution grants are active; the reviewed approval registry stays empty. Task5 requires separately reviewed exact smoke records and has not started. Two-worker progress remains NOT_READY; an initially approved smoke may use one worker as a conservative execution-only restriction. Scientific protocol v0.1.0 is unchanged. Synthetic fitting budgets are exhausted for the reviewed corrections; use non-fitting checks, not an unrestricted model-test rerun.
+
+The Task01/Task0A notes below describe historical foundation checks.
 
 Task01 infrastructure implemented for review: typed contracts, destination guards, versioned fingerprints, exclusive artifact manifests, owner-safe locks/resume and structured events. No model training or dataset/panel/fold materialization. See [Task01 handoff](planning/THESIS_TASK_01_HANDOFF.md) and [contract/threat-model documentation](reports/task01/DATA_AND_ARTIFACT_CONTRACTS.md).
 
@@ -57,7 +63,7 @@ Review corrections: job artifacts now require a complete `RunIdentity` and artif
 
 ```powershell
 .venv/Scripts/python -m rosetta_thesis --validate-config configs/experiments/task01.toml
-.venv/Scripts/python -m pytest -q
+.venv/Scripts/python -m pytest -q tests/test_infrastructure.py tests/test_review_corrections.py tests/test_task04_authorization_corrections.py
 ```
 
 Fresh public checkout: after installing pytest, run `python -m pytest -q tests/test_infrastructure.py tests/test_review_corrections.py` for the independent standard-library runtime checks. No private directories or manual `.local` creation are needed. Test setup creates a unique destination-owned `.local/pytest-*` directory; it does not clean unrelated directories. Full foundation verification also needs the project's scientific dependencies. `python -m pytest -q -m legacy_reference` explicitly selects optional historical checks; they skip when private references are absent. Full public suite reports those skips separately.

@@ -1,5 +1,13 @@
 # THESIS_TASK_0C — Dependency-aware master research plan
 
+## Current approval — Task4 / Phase1 APPROVED (2026-12-17)
+
+User xác nhận ChatGPT independently reviewed và **APPROVED Task4 cùng bounded corrections v2**. Task4 engineering scope COMPLETE; **Phase1 research infrastructure APPROVED**. Đây là external approval được ghi nhận, không phải agent tự approve. Xem [approval record](../reports/task04/APPROVAL_AND_PHASE1_MILESTONE.md).
+
+No actual research execution grant active; reviewed-approvals.json vẫn rỗng. Task5 NOT_STARTED và cần separately reviewed exact smoke execution records. Two-worker progress NOT_READY; initial approved Task5 smoke có thể dùng **one worker** như conservative execution-only restriction. Không đổi scientific protocol v0.1.0, objectives, grids, preprocessing hoặc evaluation. Không tạo smoke plans/grants từ approval này.
+
+Original/supplemental engineering ledgers và historical review bundles/producer receipts được bảo toàn. Publication/Phase1 milestone Git operations được user authorize riêng trong approval này; không tự authorize future research execution. Các Task0C statements dưới đây ghi lịch sử tại thời điểm method freeze, không phải current implementation status.
+
 ## Approval record — method contract v0.1.0
 
 User đã xác nhận ChatGPT review và **APPROVED** scientific scope, protocol design, computational policy, roadmap16 tasks và34 scientific design decisions. **Method contract ACCEPTED tại v0.1.0; Phase0 COMPLETE, không cần Task0D.** Đây là ghi nhận approval do user cung cấp, không phải agent tự phê duyệt.

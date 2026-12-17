@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "task_id": "THESIS_TASK_04_CORRECTIONS",
+  "authorization": "TASK04_REVIEW_CORRECTIONS_SUPPLEMENT_260",
+  "original_task04_invocations": 496,
+  "supplemental_max_invocations": 260,
+  "max_rows": 100,
+  "max_features": 20,
+  "max_fit_seconds": 600,
+  "max_scratch_bytes": 1073741824,
+  "BLAS_threads": 1,
+  "research_execution_authorized": false,
+  "reviewed_research_approval_registry": "configs/authorizations/reviewed-approvals.json",
+  "active_research_approvals": 0
+}
