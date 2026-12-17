@@ -1,0 +1,9 @@
+# THESIS_TASK_05 — Separate smoke split validation
+
+**PASS (non-fitting).** Kind `REVIEWED_TASK05_SMOKE`; scientific payload fingerprint `828d9e1c28bf915ba1eb9e90b20cd49302ad708070e73eee830777b917d2f7a5`. Namespace được ghi trước generation trong `namespaces-predeclared.json`: canonical JSON namespaces của generator `rosetta-thesis-task05-smoke-split-v1`, dataset LUAD, L1, outer hoặc inner outer_fold=0/1/2, seed20261218. `assignments`/`rank_key`/`partition` dùng accepted deterministic algorithm và encoding từ splits.py; không truy cập outcomes khi chọn namespace hay assign.
+
+3 outer partitions: train/test=131/66,131/66,132/65. Sáu inner train/validation=65/66,66/65;65/66,66/65;66/66,66/66. All fitting rows≥20; outer test≥5.197 unique treatment IDs; ordered indices/identities đúng; outer test exact-once; inner validation exact-once trong mỗi outer train; no inner access outer test; no duplicate partition identities. Engine validator PASS và full deterministic plan regeneration identical cho cả2 targets. Tampered duplicate/reorder/outer-test insertion vào inner train đều bị reject.
+
+L1 cho phép perturbation-gene overlap: outer group overlap22,22,25; đây không phải grouped evaluation, không claim unseen-gene generalization. IDs/group counts/index lists và9 stage bindings/target nằm trong private evidence. GE fitting variance gates chưa được chạy, không dùng outcome variance để sửa folds.
+
+Task3 authoritative registry science `dba4912c74731f550c2476c55854a6d8080c8e930321969b869b115e3b5701e7`, completion `bf46ab50aba5860e4a2d3f7c2a4dbdc5e97f15d830223ac85e8e897f3329b7c1`; historical LUAD_L1 core5×3 payload `07468615db606617c11860ca07e4c23f878663f455e1c5a524773cda6426f857`. Các hashes này chỉ historical registry reference; không phải smoke plan fingerprint. Không overwrite/regenerate canonical Task3 assignments. Task2/Task3 preservation PASS.
