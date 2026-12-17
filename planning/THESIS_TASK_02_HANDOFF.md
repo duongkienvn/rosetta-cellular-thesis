@@ -1,0 +1,32 @@
+# THESIS_TASK_02 — Handoff độc lập
+
+**COMPLETE trong authorized data preparation scope; chờ ChatGPT review.** Task1/corrections approval ghi nhận từ user. Develop HEAD0f6b473e2253412fa19f81a8236d3092e7f65690; initial clean; accepted protocol fingerprint4d4b921d8275fb2f61d8909e7e83559eff8c98708ff452c14325e75aee34bd36 unchanged. Không tự approve Task2/Task3, không stage/commit/push/merge.
+
+Implemented independent data_preparation.py/prepare_datasets.py, configs/data/task02.json, tests/test_data_preparation.py;6 Task2 reports và handoff này. Public source never imports inherited/private/source modules. Published QC and supplied profile lineage attributed separately from new individual implementation;12 collaborative Role B foundations remain inherited, Role A/C ownership unchanged.
+
+Actual inputs relative ROSETTA_NCKH_ROOT: LUAD data/raw/rosetta_upstream/LUAD-BBBC041-Caicedo/{CellPainting/replicate_level_cp_normalized.csv.gz,L1000/replicate_level_l1k.csv.gz}; LINCS work/role-b/results/task9-1-luad-lincs-transfer-2026-12-11/downloads cùng assay filenames; QC data/raw/rosetta_reference/RepCorrDF-f232059.xlsx; pinned idmap in work/role-b/results/task11-biological-interpretation-2026-12-11/sources/idmap.xlsx; validated gene/compound crosswalks Task8/Task9. Full exact relative paths, formats, sizes, hashes/schema và historical comparison locators in private dataset_manifest; machine paths remain local TOML/env.
+
+Verified raw dimensions (numeric features only): LUAD CP6144×1783, GE4232×978; LINCS CP52223×1783, GE27837×978. Exact strict both-assay QC re-derived LUAD197 treatments/69genes/1768CPwells/1576GEwells; LINCS1140/511compounds/5628/3343. Matching/duplicates/control/crosswalk checks pass; no dose/string repair. Expected historical retained identities match exactly. QC-conditioned population limitation retained.
+
+New matrices: LUAD X197×1559/y197×978; LINCS X1140×1559/y1140×978. Float64 equal-weight well means; CP inf→missing feature-wise, all-missing stays missing; GE no imputation. No fitted/global filtering/scaling/clipping or target replacement. Replicate counts and ordered treatment/group metadata separate; control references separate. Common1559 CP/978GE are lexical raw-schema intersections; native/source-only identities preserved privately.
+
+Materialized panels: smoke2, diagnostic32, locked core89 (ranks33–121), robustness32, optional comparator/null4 per Task2 explicit scope, full978 with origin labels. Exact SHA256 namespace/seed rule, incoming-order independence, cardinalities/disjointness/subsets/full coverage independently verified. No historical scores/predictions consumed. Pinned978 unique probe-symbol rows; one incomplete taxonomy/Entrez annotation unresolved, no alias repair. Shared names do not prove physical units/calibration.
+
+Immutable output root `data/processed/thesis/task02/THESIS_TASK_02/task02-20261217-b/core-data`. Full preparation fingerprint `f28649a63bdf12343c98f667c6851ed8d58e61be5877ffd5bb40b85076cce084`. CP/GE logical DatasetContract fingerprints below; byte hashes separately in complete.json. Completion fingerprint `65553d6bd79e968d67e5c8f5025e7d537fea0b12201d6c4789599162dbc66af9` stored in private receipt and review bundle for trusted comparison.
+
+- LINCS X: `c5b70d19f6afea9a6c9869fb34933cbe04faca022470e2b0d2d8104712c2a9ae`; y: `8925a7d5a21f06aef31fc7a2120b05f7bbf3e8b6e16949b02027d213a1091f2f`.
+- LUAD X: `e339096d234d7252c161a8a5e96b2295f0a3a74c769ecbf60bb169ac24168412`; y: `44c0ebc1adea1d5e67452479d47593e88c7513e8c9ef0084d590843b40950c12`.
+
+Historical consistency: aligned LUAD197×1347 CP and197×978GE; LINCS1140×1347CP/1140×978GE pass predeclared atol1e-10/rtol1e-8/equal_nan, no mask discrepancy. Compare only genuinely overlapping equivalent lineages, not new1559 vs historical globally selected space as whole equality. Numerical errors/exact-cell counts private. Independent raw-well arithmetic checks first/middle/last treatments per assay pass; all saved matrices/byte hashes/identity alignment/manifest re-read pass. No estimator refit/parity claim.
+
+Numerical diagnostics preserve missing/all-missing CP aggregates and extreme finite/zero-variance columns; full per-feature/probe validity flags private, diagnostic only. GE finite/nonconstant descriptively; later partition estimability not inferred. Actual source A549 and GE96h(LUAD)/24h(LINCS) rechecked; CP time/normalization scaler provenance/target-scale compatibility NOT_VERIFIED. No cross-dataset biological calibration or causal claims.
+
+Tests: local97 PASS/0 FAIL/0 SKIP, clean public91 PASS/0 FAIL/6 optional legacy SKIP;18 new synthetic cases, all approved Task1 tests retained. Protocol pin, pip check, source hashes, whitespace/hygiene/ignore and bundle checks pass; receipts in ZIP. First attempt blocked at an extra taxonomy filter before publication; filter removed to honor approved exact probe eligibility, missing annotation preserved. No canonical failed output overwritten.
+
+Resources: successful preparation wall approximately54.95s before final publication/verification; sampled RSS306,962,432 bytes and recorded Windows process peak772,677,632 bytes at receipt capture. Dataset output40,675,407 bytes; final task scratch/ZIP/storage summary in bundle, below5GiB. Python3.13.5 with existing scientific pins;0 model fits/searches/permutations, no transforms fitted/folds generated/downloads/environment changes.
+
+Source preservation:67,437 size/mtime entries and source Git HEAD/status unchanged before/after;12 actual input SHA256 reverified. Excludes .git/.venv/__pycache__/.idea, not full source-byte/OS protection proof. Guard TOCTOU/network/power-loss limitations remain. Full unpublished identities/diagnostics/matrices private/ignored; no redistribution permission inferred.
+
+Readiness for Task3: prepared within-dataset inputs meet Task2 contracts, pending ChatGPT review of actual fingerprints/data. Missingness/extremes require later fold-local masks under separate authorization. External scale interpretation unresolved but does not block valid within-dataset preparation. No unresolved cohort/source discrepancy known. Task3 not started.
+
+Review ZIP: .local/review-bundles/thesis-task-02-review.zip, standalone Vietnamese master/handoff + all6 reports, source/tests/config, lightweight cohort/universe/panel/diagnostic/historical evidence, receipts, inventory, README/SHA256 manifest. Full matrices/raw/checkpoints/weights/environments excluded. CRC/member hashes/Git-ignore checked. Dừng để ChatGPT review.

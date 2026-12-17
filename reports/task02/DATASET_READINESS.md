@@ -1,0 +1,9 @@
+# THESIS_TASK_02 — Readiness/limitations
+
+Preparation contracts satisfied for both datasets; outputs MATERIALIZED_PENDING_REVIEW. This is readiness evidence for reviewing future Task3, not execution authorization or scope approval. No unresolved cohort/source-shape/identity discrepancy. All GE aggregates finite/nonconstant descriptively, without dropping/replacing targets; per-feature/probe validity flags remain private and diagnostic-only. Later fitting-partition estimability still must be checked.
+
+CP retains missing/all-missing aggregates, zero/near-zero-variance columns and extreme finite values. Those are faithful supplied-representation observations, not repaired data. No global masks, scaling, clipping or imputation; Task3 must fit permitted masks/transforms inside actual fitting partitions. Full numerical counts/feature finite coverage and extreme diagnostics in private evidence. Do not infer that aligned matrices are numerically safe for every fit.
+
+Raw metadata rechecked: A549 in both assays/cohorts, GE LUAD96h vs LINCS24h; CP measurement time NOT_VERIFIED. Supplied normalization/scaler arrays and target units/calibration remain unverified; genetic vs chemical perturbations, assay/time/batch/sample-size differences remain confounded. Header intersection is approved metadata-level assumption, not calibrated cross-dataset biology. No destination outcome scaling or external prediction performed. Outcome-conditioned QC limits prospective claims.
+
+Negative outcomes/failure gates retained. Rights for inherited mappings/research materials remain separate: full identity/panel/diagnostic evidence private; raw matrices and ZIP ignored. No causal, biological calibration, exact paper reproduction, historical-model parity or new performance claim. Source read-only preserved according to recorded metadata/Git and input-byte audits; guards do not provide an OS sandbox.
