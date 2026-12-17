@@ -1,0 +1,4 @@
+model,lambda_candidates,l1_ratio,H,alpha_mapping,status
+Lasso,0.0001;0.001;0.01;0.1;1,,5,alpha=lambda,ACCEPTED_METHOD_V0_1_0; EXECUTION_NOT_AUTHORIZED
+Ridge,0.0001;0.01;1;100;10000,,5,alpha=n_fitting*lambda; no reused full-n alpha inside CV,ACCEPTED_METHOD_V0_1_0; EXECUTION_NOT_AUTHORIZED
+ElasticNet,0.0001;0.001;0.01;0.1;1,0.2;0.8,10,alpha=lambda,ACCEPTED_METHOD_V0_1_0; EXECUTION_NOT_AUTHORIZED

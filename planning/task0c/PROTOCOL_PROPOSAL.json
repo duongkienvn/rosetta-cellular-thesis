@@ -1,0 +1,107 @@
+{
+  "protocol_id": "THESIS-0C-v0.1.0",
+  "status": "ACCEPTED_METHOD_CONTRACT",
+  "training_authorized": false,
+  "materialized_targets": false,
+  "materialized_folds": false,
+  "frozen_thesis_datasets": false,
+  "datasets": [
+    "LUAD-BBBC041-Caicedo",
+    "LINCS-Pilot1"
+  ],
+  "direction": "CP_to_GE",
+  "expected_common_CP_schema_count": 1559,
+  "expected_GE_universe": 978,
+  "seeds": {
+    "target_ranking": 20261217,
+    "split": 20261218,
+    "model": 20261219,
+    "optional_MLP": 20261220,
+    "bootstrap": 20261221,
+    "optional_null": 20261222
+  },
+  "folds": {
+    "outer": 5,
+    "inner": 3,
+    "fallback": "3x3 only reviewed structural gate, not outcome-driven"
+  },
+  "panel_rule": "SHA256 rosetta-thesis-target-v1|20261217|probe_id; lexical digest then ID; no identities selected at0C",
+  "panels": {
+    "smoke": "pilot first2",
+    "diagnostic": "ranks1..32",
+    "locked_core": "ranks33..121,89targets",
+    "robustness": "first32 locked-core",
+    "optional_comparators": "first4 locked-core",
+    "full_expansion": "all978,origin labels retained"
+  },
+  "models": {
+    "Lasso": {
+      "lambda": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1
+      ],
+      "alpha_mapping": "alpha=lambda"
+    },
+    "Ridge": {
+      "lambda": [
+        0.0001,
+        0.01,
+        1,
+        100,
+        10000
+      ],
+      "alpha_mapping": "alpha=n_fitting*lambda; no reused full-n alpha inside CV"
+    },
+    "ElasticNet": {
+      "lambda": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1
+      ],
+      "l1_ratio": [
+        0.2,
+        0.8
+      ],
+      "alpha_mapping": "alpha=lambda"
+    }
+  },
+  "preprocessing": {
+    "P0": "training<=5% missing mask; median; SD>1e-8; StandardScalerX/y",
+    "P1": "P0 with source quantile .001,.999 clipping before variance/scaling",
+    "P2": "P0 with X RobustScaler 25/75; y StandardScaler"
+  },
+  "primary_endpoint": "per-target pooled OOF R2, median across panel with full failure/coverage denominators",
+  "formal_targetwise_tests": false,
+  "mandatory_null_repeats": 0,
+  "conditional_bootstrap_draws": 2000,
+  "version": "0.1.0",
+  "approval": {
+    "basis": "Explicit user confirmation of ChatGPT review in this session",
+    "research_scope": "APPROVED",
+    "scientific_design_decisions_reviewed": 34,
+    "method_contract": "ACCEPTED",
+    "computational_policy": "APPROVED",
+    "roadmap_tasks": 16,
+    "Phase0": "COMPLETE",
+    "Task0D_required": false,
+    "supervisor_registration_title": "PROVISIONAL",
+    "future_conditional_gates": "UNRESOLVED_UNTIL_THEIR_OWN_EVIDENCE_AND_REVIEW",
+    "pilot_amendments": "REVIEW_AND_VERSION_BEFORE_LOCKED89"
+  },
+  "dataset_fingerprints_materialized": false,
+  "implementation_authorized": false,
+  "downloads_authorized": false,
+  "full_scale_experiments_authorized": false,
+  "review_clarifications": {
+    "complete_OOF": "No complete pooled OOF R2 without all planned outer-fold predictions and exact once row coverage; incomplete target stays NA/incomplete",
+    "bootstrap_population": "Fixed paired target set; any undefined required target metric makes that contrast draw undefined; report counts, no silent target-subset or redraw",
+    "Ridge_alpha": "n_fitting * lambda in each inner/outer/source fitting partition",
+    "grid_lock": "No external test-score grid selection; diagnostic amendments reviewed/versioned before locked89",
+    "public_runtime": "Independent version-controlled thesis runtime; no Git-ignored inherited module dependency"
+  }
+}

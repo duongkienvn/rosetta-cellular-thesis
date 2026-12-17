@@ -1,0 +1,4 @@
+arm,purpose,fits,formal_p_values,scope
+TierA,paired descriptive metrics/conditional uncertainty,0,False,No mandatory permutation models
+optional_fixed_signal_disruption,"broken-signal diagnostic, not valid group significance",600,False,2datasets*4diagnosticTargets*3models*5outer*5repeats
+optional_retuned_signal_disruption,selection-aware diagnostic only; no exchangeability claim,12600,False,same counts but3inner and full compact grid

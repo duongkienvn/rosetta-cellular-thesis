@@ -1,0 +1,17 @@
+id,title,priority,related_RQ,dependencies,required_approval,status
+T01,Infrastructure hardening / independent data contracts,CORE,RQ1–5,,Task0C method accepted v0.1.0; explicit Task1 authorization still required; no execution authorized now,FUTURE_TASK_NOT_AUTHORIZED
+T02,Core dataset revalidation / target-universe materialization,CORE,RQ1–5,T01,Explicit task authorization; actual fingerprints reviewed before scientific runs,FUTURE_TASK_NOT_AUTHORIZED
+T03,Evaluation / split / fold-local preprocessing implementation,CORE,RQ1–4,T02,"Explicit implementation task approval; synthetic transformer tests are future scope, not0C",FUTURE_TASK_NOT_AUTHORIZED
+T04,Scalar linear models / persistence / comparison engine,CORE,RQ1–5,T03,Explicit implementation/test authorization; no automatic research run,FUTURE_TASK_NOT_AUTHORIZED
+T05,Authorized smoke / execution scaling check,CORE,RQ1–5 engineering,T04,Explicit model-fitting smoke approval and exact fixed configs before run,FUTURE_TASK_NOT_AUTHORIZED
+T06,32-target diagnostic pilot / protocol-lock gate,CORE-development,RQ1–4,T05,Pilot fitting approval then protocol-lock plus core-budget approval; no planning loop without new evidence,FUTURE_TASK_NOT_AUTHORIZED
+T07,Locked89 within / unseen-perturbation benchmark,CORE,RQ1–3,T06,"Explicit expensive core-run approval,not inferred from pilot approval",FUTURE_TASK_NOT_AUTHORIZED
+T08,Matched source-only transfer / target-scale decision,CORE,RQ4,T07,Explicit transfer-fit budget approval plus pre-score scale-gate review,FUTURE_TASK_NOT_AUTHORIZED
+T09,Controlled numerical robustness ablations,CORE,RQ3–4,T08,Explicit ablation-fit approval;primary remainsP0 regardless findings,FUTURE_TASK_NOT_AUTHORIZED
+T10,Coefficient / family stability and narrative,CORE,"RQ3,RQ5",T09,Explicit analysis task approval;no new model training,FUTURE_TASK_NOT_AUTHORIZED
+T11,Supporting profile acquisition / readiness audit,SUPPORTING-GATED,RQ1/RQ2expansion,T01,Separate explicit download/task authorization; no downloads authorized at0C; stop for post-acquisition review,FUTURE_TASK_NOT_AUTHORIZED
+T12,Bounded supporting-dataset benchmark,TIER-B-OPTIONAL,RQ1–3,T11;T04;T06,Explicit dataset/model/fold/run approval after T11 review,FUTURE_TASK_NOT_AUTHORIZED
+T13,Selected full978-target linear expansion,TIER-B-OPTIONAL,RQ2/RQ3,T10,Explicit full-scale target/level/model run authorization,FUTURE_TASK_NOT_AUTHORIZED
+T14,Optional nonlinear / latent / diagnostic sensitivity,TIER-C-OPTIONAL,RQ3/RQ4,T10,Separate arm-specific authorization before fitting,FUTURE_TASK_NOT_AUTHORIZED
+T15,Independent saved-output scientific verification,CORE,RQ1–5,T10,Explicit verification-task authorization; no automatic experiment repeat,FUTURE_TASK_NOT_AUTHORIZED
+T16,Integrated thesis research handoff / milestone review,CORE,ALL,T15,Explicit integration authorization; commit/push/main milestone require separate user requests,FUTURE_TASK_NOT_AUTHORIZED

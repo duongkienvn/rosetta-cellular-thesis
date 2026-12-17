@@ -1,0 +1,14 @@
+experiment_id,tier,datasets_or_sources,evaluation_levels,targets_per_dataset,outer_folds,inner_folds,candidate_counts,arms,repetitions,nominal_model_fits,final_model_result_records,successful_final_states_upper_bound,null_repeats,runtime,notes
+S0_SMOKE,A,1,1,2,3,2,1;1;1,1,1,54,6,18,0,UNKNOWN; arithmetic not runtime forecast,54fits; no null; dataset/pilot first2 only
+D32_WITHIN_GROUPED,A-development,2,2,32,5,3,5;5;10,1,1,40320,384,1920,0,UNKNOWN; arithmetic not runtime forecast,"Diagnostic32, no untouched confirmation claim"
+D32_EXTERNAL,A-development,2,1,32,0,3,5;5;10,1,1,4032,192,192,0,UNKNOWN; arithmetic not runtime forecast,Source-only diagnostic; matched controls from same D32 fits
+C89_WITHIN_GROUPED,A,2,2,89,5,3,5;5;10,1,1,112140,1068,5340,0,UNKNOWN; arithmetic not runtime forecast,Locked target-disjoint89; 8 primary contrasts
+C89_EXTERNAL,A,2,1,89,0,3,5;5;10,1,1,11214,534,534,0,UNKNOWN; arithmetic not runtime forecast,Reuse identical destination/source controls; no extra CV control fits
+R32_WITHIN_GROUPED,A,2,2,32,5,3,5;5;10,2,1,80640,768,3840,0,UNKNOWN; arithmetic not runtime forecast,P1/P2 only; P0 reused from C89
+R32_EXTERNAL,A,2,1,32,0,3,5;5;10,2,1,8064,384,384,0,UNKNOWN; arithmetic not runtime forecast,P1/P2 source refits; P0 reused
+F978_GROUPED_TOTAL,B,2,1,978,5,3,5;5;10,1,1,616140,5868,29340,0,UNKNOWN; arithmetic not runtime forecast,"Level2 only; full total, not additive to C89 grouped"
+F978_GROUPED_INCREMENT,B,2,1,889,5,3,5;5;10,1,1,560070,5334,26670,0,UNKNOWN; arithmetic not runtime forecast,"978-89; includes32 diagnostic-origin targets, rerun under locked protocol"
+GRID_EXTENSION_DIAGNOSTIC_MAX,A-review gate,2,2,32,5,3,6;6;12,1,1,48000,384,1920,0,UNKNOWN; arithmetic not runtime forecast,One new endpoint/model branch; nonadditive revised pilot upper scenario
+OPTIONAL_MLP_WITHIN_GROUPED,C,2,2,4,5,3,12,1,1,2960,16,80,0,UNKNOWN; arithmetic not runtime forecast,"Different model, new4target protocol; historical states not paired"
+OPTIONAL_PLS_WITHIN_GROUPED,C,2,2,4,5,3,4,1,1,1040,16,80,0,UNKNOWN; arithmetic not runtime forecast,Training-rank constrained scalar PLS
+SUPPORTING32_PER_DATASET,B-readiness gate,1,2,32,5,3,5;5;10,1,1,20160,192,960,0,UNKNOWN; arithmetic not runtime forecast,Only after actual groups/targets meet readiness; fold fallback changes counts
