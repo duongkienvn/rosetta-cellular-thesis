@@ -1,0 +1,3 @@
+dataset,groups,missing_group_rows,singletons,min,median,max,max_group_fraction,duplicate_treatment_ids,candidate_outer_folds_not_frozen,candidate_inner_folds_not_frozen,status
+LUAD,69,0,39,1,1.0,26,0.1319796954314721,0,3;5;9,3;5,CONDITIONALLY_FEASIBLE; no new split assignments generated
+LINCS,511,0,234,1,2.0,5,0.0043859649122807015,0,3;5;9,3;5,CONDITIONALLY_FEASIBLE; no new split assignments generated

@@ -30,4 +30,10 @@ This is an independent individual graduation thesis repository, not the collabor
 
 ## Workflow
 
-Only execute the authorized task. Do not start the next task automatically. Report concrete blockers and unverified assumptions; create a standalone Vietnamese handoff retaining English technical terminology for every task. Stop after Task 0A for user/ChatGPT review.
+Only execute the authorized task. Do not start the next task automatically. Report concrete blockers and unverified assumptions.
+
+- After every authorized thesis task, create a standalone Vietnamese handoff retaining English technical terminology and a private review bundle ZIP under `.local/review-bundles/`.
+- Each bundle must include a standalone master review document, supporting reports, lightweight scientific evidence, verification results and a SHA256 manifest. Keep private evidence, bundles and ZIP archives Git-ignored; exclude raw datasets, full checkpoints, model weights, environments and secrets.
+- Stop after every authorized task for user/ChatGPT review. Do not approve the research scope or start the next task automatically.
+- Commit/push only after user/ChatGPT approval and an explicit user request to commit/push. Review candidate files, publication hygiene, tests and staged diff first.
+- Work on `develop`. Merge into `main` only at explicitly approved milestones; never merge automatically after completing a task.

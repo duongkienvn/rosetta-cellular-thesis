@@ -1,0 +1,6 @@
+space,common_columns,identity_sha256,exact_identity_list,semantic_compatibility
+normalized_CP,1559,0bb1b473473912b695d87e01e1b03583f143539df152aa769336e4bf0e60cd29,.local/task0b/compatibility-identities.json,NOT_VERIFIED; exact naming alone insufficient
+selected_CP,228,c3d969d40ef16aa234dad2a1ca865ddf253497d1017e332642885b46a2577331,.local/task0b/compatibility-identities.json,NOT_VERIFIED; exact naming alone insufficient
+GE,978,75a718008355736e12ac648b8daee7fa9b858eff2c4bfa4f85d4c08bdc380278,.local/task0b/compatibility-identities.json,NOT_VERIFIED; exact naming alone insufficient
+historical_transfer_CP,1347,,.local/task0b/compatibility-identities.json,NOT_VERIFIED; exact naming alone insufficient
+historical_transfer_GE,978,,.local/task0b/compatibility-identities.json,NOT_VERIFIED; exact naming alone insufficient

@@ -1,5 +1,22 @@
 # Trained Model & Experiment Artifact Inventory — Task 0A
 
+## Task 0B correction/addendum — 17/12/2026
+
+**Authoritative correction: INVENTORY_DETECTOR_MISSED_STATE_SCHEMA; STATES_PRESENT_AND_LOCATED.** Historical Task0A detector missed actual nested MLP keys `coefs`, `intercepts`, `x_mean`, `x_scale`, `y_mean`, `y_scale` under top-level `model_states`. The older no-MLP-weights statements/tables below are retained as original audit provenance and are superseded for the representative records identified here. No historical NCKH file or original scan receipt was edited.
+
+Two canonical real checkpoints contain18 unique outer-fold states (9 per target):
+
+- `work/role-b/results/task10-1-full-scale-mlp-2026-12-12/checkpoints/real/CP_to_GE/203379_at.json`,6,517,235 bytes; SHA256 `b137b11079954c3d013f6dd33ecf30bca2951a7bcdbee114b8e9ecf42f228918`.
+- `work/role-b/results/task10-1-full-scale-mlp-2026-12-12/checkpoints/real/GE_to_CP/Cells_Texture_SumAverage_ER_10_0.json`,19,232,843 bytes; SHA256 `da316d7f44b245fee52eecf5d517dfa6b5f8d7097e019cd3903eed77f518ebed`.
+
+Each has a hash-identical copy under `task10-1-1-parallelism-optimization/scientific/checkpoints/real/<direction>/`. Four physical records/36 fold copies represent18 distinct saved states, not36 independent models. Canonical files total25,750,078 bytes; weights were not copied into thesis or staged.
+
+Current targeted hash/schema checks pass; layer dimensions, X/y scalers and activation/output semantics are sufficient for original fold-estimator inference when bound feature order/partition/protocol is honored. Historical `saved_model_state_coverage.csv`, `scientific_verification.json` and `common.py:state_of/reconstruct` corroborate18-fold reconstruction. Current numerical reconstruction NOT_RUN; no fitting, source runner execution, unpickle or full13.30GB rescan. Optimizer state absent from this serialization; exact Adam resume unavailable. Raw network weights alone are not validated feature importance. Other MLP targets remain saved-result references without complete fitted states.
+
+Evidence and limitations: [Task0B baseline audit](../../planning/THESIS_BASELINE_REUSE_AUDIT.md), private `.local/task0b/mlp-reconciliation.json`. The16 main +2smoke numeric Lasso states previously identified remain valid findings. Future detector schema tests are technical debt; this addendum does not silently alter the historical detector or scientific protocol.
+
+## Original Task 0A inventory (preserved)
+
 Kiểm kê read-only toàn bộ physical files dưới `work/role-b/`, `branch_b/` và `data/processed/role-b/`, ngoại trừ `.venv` và Python bytecode. Không copy historical checkpoints, không import runner, không unpickle, không training/retrain/permutation. Paths relative source root cấu hình qua `ROSETTA_NCKH_ROOT`.
 
 **PUBLICATION_PERMISSION_NOT_VERIFIED** cho inherited artifacts. Bảng là storage/schema metadata, không công bố numerical results/weights. File-level paths/sizes/JSON SHA256 và state-key detections lưu ignored `.local/task0a/model-artifact-files.csv`; detailed schema results ở `linear-state-schema-checks.json`.
